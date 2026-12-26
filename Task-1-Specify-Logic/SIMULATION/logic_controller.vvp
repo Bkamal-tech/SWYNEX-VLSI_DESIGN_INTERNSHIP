@@ -1,0 +1,41 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2009.vpi";
+S_0000016feeea6720 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0000016feeea68b0 .scope module, "logic_controller" "logic_controller" 3 2;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "reset";
+    .port_info 1 /INPUT 1 "enable";
+    .port_info 2 /INPUT 1 "input_a";
+    .port_info 3 /INPUT 1 "input_b";
+    .port_info 4 /OUTPUT 1 "y";
+o0000016fef0c70c8 .functor BUFZ 1, C4<z>; HiZ drive
+L_0000016feeea6da0 .functor NOT 1, o0000016fef0c70c8, C4<0>, C4<0>, C4<0>;
+o0000016fef0c7038 .functor BUFZ 1, C4<z>; HiZ drive
+L_0000016feeead650 .functor AND 1, L_0000016feeea6da0, o0000016fef0c7038, C4<1>, C4<1>;
+o0000016fef0c7068 .functor BUFZ 1, C4<z>; HiZ drive
+L_0000016feeead6c0 .functor AND 1, L_0000016feeead650, o0000016fef0c7068, C4<1>, C4<1>;
+o0000016fef0c7098 .functor BUFZ 1, C4<z>; HiZ drive
+L_0000016feeead730 .functor AND 1, L_0000016feeead6c0, o0000016fef0c7098, C4<1>, C4<1>;
+v0000016feeea6fc0_0 .net *"_ivl_0", 0 0, L_0000016feeea6da0;  1 drivers
+v0000016feeea6a40_0 .net *"_ivl_2", 0 0, L_0000016feeead650;  1 drivers
+v0000016feeea6ae0_0 .net *"_ivl_4", 0 0, L_0000016feeead6c0;  1 drivers
+v0000016feeead330_0 .net "enable", 0 0, o0000016fef0c7038;  0 drivers
+v0000016feeead3d0_0 .net "input_a", 0 0, o0000016fef0c7068;  0 drivers
+v0000016feeead470_0 .net "input_b", 0 0, o0000016fef0c7098;  0 drivers
+v0000016feeead510_0 .net "reset", 0 0, o0000016fef0c70c8;  0 drivers
+v0000016feeead5b0_0 .net "y", 0 0, L_0000016feeead730;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "Task-1-Specify-Logic/RTL/logic_controller.v";
