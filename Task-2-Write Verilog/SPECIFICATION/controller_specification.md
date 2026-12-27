@@ -26,7 +26,7 @@ The controller updates its output at every rising edge of the clock.
 The next-state output is defined as:
 
 ```math
-\(y_{\mathrm{next}} = \begin{cases} 0, & \text{if } \mathrm{reset} = 1 \\ \mathrm{enable} \cdot \mathrm{input\_a} \cdot \mathrm{input\_b}, & \text{if } \mathrm{reset} = 0 \end{cases}\)
+y_{\mathrm{next}} = \begin{cases} 0, & \text{if } \mathrm{reset} = 1 \\ \mathrm{enable} \cdot \mathrm{input\_a} \cdot \mathrm{input\_b}, & \text{if } \mathrm{reset} = 0 \end{cases}
 ```
 
 ## 5. Timing Assumptions
