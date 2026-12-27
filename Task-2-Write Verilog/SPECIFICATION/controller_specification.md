@@ -25,56 +25,12 @@ The controller updates its output at every rising edge of the clock.
 
 The next-state output is defined as:
 
-𝑦
-next
-=
-{
-0
-,
-if reset
-=
-1
-𝑒
-𝑛
-𝑎
-𝑏
-𝑙
-𝑒
-⋅
-𝑖
-𝑛
-𝑝
-𝑢
-𝑡
-𝑎
-⋅
-𝑖
-𝑛
-𝑝
-𝑢
-𝑡
-𝑏
-,
-if reset
-=
-0
-y 
-next
-​
- ={ 
-0,
-enable⋅input 
-a
-​
- ⋅input 
-b
-​
- ,
-​
-  
-if reset=1
-if reset=0
-​
+$$
+y_{\text{next}} = \begin{cases}
+0, & \text{if } \text{reset} = 1 \\
+\text{enable} \cdot \text{input\_a} \cdot \text{input\_b}, & \text{if } \text{reset} = 0
+\end{cases}
+$$
 
 ## 5. Timing Assumptions
 - Clock frequency: 100 MHz.
