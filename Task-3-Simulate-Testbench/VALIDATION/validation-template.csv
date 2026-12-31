@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Output matches truth table,16/16 binary combinations matched through Verilog simulation,PASS,EVIDENCE/simulation_results.png
+T02,Missing or empty input,Missing input should be detected,Empty input_a detected by PowerShell CSV validation,PASS,EVIDENCE/csv_validation_results.png
+T03,Constraint violation,Non-binary input should be detected,Invalid value 2 in input_a detected by PowerShell CSV validation,PASS,EVIDENCE/csv_validation_results.png
